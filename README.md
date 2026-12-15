@@ -18,8 +18,8 @@
 * **100% Offline & Local-First:** All files stay strictly on your local drive. Zero cloud sync, zero analytics, and zero network requests.
 * **Reader & Editor Modes:** Switch seamlessly between clean reading views and distraction-free Markdown editing.
 * **Typography & Appearance Controls (`v1.1.0`):** Adjust font size on the fly and switch text colors (black, red, blue) directly from the toolbar for structured reading and annotation.
-* **Interactive Document Outline:** Navigate long manuscripts, technical notes, and structured documents via an improved heading outline panel.
-* **Portable & Installer Builds:** Available both as a standard Windows installer (`x64-setup.exe`) and a standalone portable executable.
+* **Document Outline:** Navigate manuscripts, technical notes, and structured documents via an interactive heading outline panel.
+* **Native Windows x64 Installer:** Clean installation and uninstallation via standard Windows installer (`x64-setup.exe`) or package managers.
 
 ---
 
